@@ -2,7 +2,7 @@ Welcome to the crash_course wiki!
 
 
 <p>#Table of contents</p>
-##Part 1
+## Part 1
 
 ### Chapter 1 - overview/how to install python. 
 ### Chapter 2 - variables and simple data types
