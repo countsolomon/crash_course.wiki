@@ -1,7 +1,7 @@
 Welcome to the crash_course wiki!
 
 
-<p>#Table of contents</p>
+<p># Table of contents</p>
 ## Part 1
 
 ### Chapter 1 - overview/how to install python. 
